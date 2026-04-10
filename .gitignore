@@ -1,0 +1,10 @@
+build/
+cmake-build-*/
+CMakeFiles/
+*.user
+*.autosave
+*.o
+*.obj
+*.exe
+*.log
+chat.db
